@@ -51,7 +51,7 @@ __「我々式マイクラ人狼」__
 ## 人数内訳
 役職の人数は、サーバに存在しているプレイヤー数に応じて増減します。
 
-役職の人数内訳は[こちら][Breakdown]。
+役職の人数内訳は[こちら][Role-Breakdown]。
 
 ## 配布アイテム
 各自、攻撃アイテム・役職アイテム(杖)・特殊アイテム1つが配られます。
@@ -61,12 +61,12 @@ __「我々式マイクラ人狼」__
 ## 特殊アイテム内訳
 配布される特殊アイテムは、プレイヤー数に応じて決まっています。
 
-アイテムの内訳は[こちら][SpecialItem]。
+アイテムの内訳は[こちら][Item-Breakdown]。
 
 [1]:https://www.youtube.com/channel/UCIZzHNbzlIskx3TxGznRyYg
 [2]:https://youtu.be/X9nXLUE6ZIY
 [3]:https://dic.nicovideo.jp/id/5501981 
-[Breakdown]:https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Breakdown
+[Role-Breakdown]:https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role-Breakdown
 [Role]:https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role
 [Item]:https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item
-[SpecialItem]:https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/SpecialItem
+[Item-Breakdown]:https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item-Breakdown
