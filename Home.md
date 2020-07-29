@@ -92,21 +92,21 @@ __「我々式マイクラ人狼」__
 ## 役職
 役職は、以下の13役職です。
  - 村人陣営
-   - 村人
-   - 予言者
-   - 霊媒師
-   - 共有者<sub>(追加役職としてのみ)</sub>
-   - 探偵<sub>(追加役職としてのみ)</sub>
-   - 怪盗<sub>(追加役職としてのみ)</sub>
-   - 猫又<sub>(追加役職としてのみ)</sub>
-   - 偽予言者<sub>(追加役職としてのみ, v1.1以降)</sub>
+   - [村人](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#村人)
+   - [予言者](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#予言者)
+   - [霊媒師](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#霊媒師)
+   - [共有者<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#共有者)
+   - [探偵<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#探偵)
+   - [怪盗<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#怪盗)
+   - [猫又<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#猫又)
+   - [偽予言者<sub>(追加役職としてのみ, v1.1以降)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#偽予言者)
  - 人狼陣営
-   - 人狼
-   - 白狼<sub>(追加役職としてのみ, v1.1以降)</sub>
-   - 狂人
+   - [人狼](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#人狼)
+   - [白狼<sub>(追加役職としてのみ, v1.1以降)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#白狼)
+   - [狂人](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#狂人)
  - 羽衣狐陣営
-   - 羽衣狐<sub>(追加役職としてのみ)</sub>
-   - 背徳者<sub>(追加役職としてのみ, v1.1以降)</sub> 
+   - [羽衣狐<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#羽衣狐)
+   - [背徳者<sub>(追加役職としてのみ, v1.1以降)</sub> ](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#背徳者)
 
 役職の詳細説明は[こちら][Role]。
 
