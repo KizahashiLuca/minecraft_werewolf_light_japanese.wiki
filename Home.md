@@ -71,21 +71,21 @@ __「我々式マイクラ人狼」__
  - 矢
  - 杖(レッドストーントーチ)
  - 特殊アイテム1つ
-   - 棒
-   - 不死のトーテム
-   - 即死の残留ポーション
-   - エンダーパール
-   - ダイヤモンドのクワ
-   - エリトラ
-   - フラッシュバン
-   - 透明化のポーション
-   - 俊敏のポーション
-   - 跳躍のポーション
-   - トライデント
-   - コンカッション地雷
-   - クロスボウ
-   - スティッキー地雷<sub>(MC1.15以降)</sub>
-   - テレポーター<sub>(MC1.16以降)</sub>
+   - [棒](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#棒)
+   - [不死のトーテム](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#不死のトーテム)
+   - [即死の残留ポーション](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#即死の残留ポーション)
+   - [エンダーパール](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#エンダーパール)
+   - [ダイヤモンドのクワ](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#ダイヤモンドのクワ)
+   - [エリトラ](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#エリトラ)
+   - [フラッシュバン](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#フラッシュバン雪玉)
+   - [透明化のポーション](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#透明化のポーション)
+   - [俊敏のポーション](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#俊敏のポーション移動速度上昇Ⅲ)
+   - [跳躍のポーション](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#跳躍のポーション跳躍力上昇Ⅹ)
+   - [トライデント](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#トライデント)
+   - [コンカッション地雷](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#コンカッション地雷ハチミツブロック)
+   - [クロスボウ](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#クロスボウ)
+   - [スティッキー地雷<sub>(MC1.15以降)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#スティッキー地雷ハチミツブロック-mc115以降)
+   - [テレポーター<sub>(MC1.16以降)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#テレポーターランタン魂のランタン-mc116以降)
 
 アイテムの詳細説明は[こちら][Item]。
 
