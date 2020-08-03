@@ -46,7 +46,7 @@
 ### ゲームモード(人狼勝利条件)
  - 村人陣営 (村人/予言者/霊媒師/共有者/探偵/猫又/偽予言者)
    - 勝利条件 : **人狼陣営の全滅**
- - 人狼陣営(人狼/白狼)  
+ - 人狼陣営 (人狼/白狼/狂人)  
     人狼陣営の勝利条件は、3つのモードから選択可能。
    - 通常人狼モード
      - 勝利条件 : **村人陣営を人狼陣営の人数以下にすること**
@@ -54,14 +54,10 @@
      - 勝利条件 : **村人陣営が2人以下にすること**
    - 殲滅モード
      - 勝利条件 : **村人陣営の全滅**
- - 狂人
-   - 勝利条件 : **人狼陣営勝利時に生存**
- - 羽衣狐
+ - 羽衣狐/背徳者
    - 勝利条件 : **村人/人狼どちらかの陣営が勝利条件達成時に生存**
- - 背徳者
-   - 勝利条件 : **羽衣狐勝利時に生存**
  - 怪盗
-   - 勝利条件 : **盗んだ役職の勝利条件**
+   - 勝利条件 : **盗んだ役職の勝利条件**に依存
 
 ## 配布アイテム
 各自、以下のアイテムが配布されます。
@@ -97,14 +93,16 @@
    - [探偵<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#探偵)
    - [怪盗<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#怪盗)
    - [猫又<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#猫又)
-   - [偽予言者<sub>(追加役職としてのみ, v1.1以降)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#偽予言者v11以降)
+   - [偽予言者<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#偽予言者)
+   - [賢者<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#賢者)
  - 人狼陣営
    - [人狼](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#人狼)
-   - [白狼<sub>(追加役職としてのみ, v1.1以降)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#白狼v11以降)
+   - [白狼<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#白狼)
    - [狂人](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#狂人)
+   - [狂信者<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#狂信者)
  - 羽衣狐陣営
    - [羽衣狐<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#羽衣狐)
-   - [背徳者<sub>(追加役職としてのみ, v1.1以降)</sub> ](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#背徳者v11以降)
+   - [背徳者<sub>(追加役職としてのみ)</sub> ](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#背徳者)
 
 役職の詳細説明は[こちら][Role]。
 
@@ -113,7 +111,6 @@
 
 役職の人数内訳は[こちら][Role-Breakdown]。
 
-[^v]:v1.1以降
 [1]:https://www.youtube.com/channel/UCIZzHNbzlIskx3TxGznRyYg
 [2]:https://youtu.be/X9nXLUE6ZIY
 [3]:https://dic.nicovideo.jp/id/5501981 
