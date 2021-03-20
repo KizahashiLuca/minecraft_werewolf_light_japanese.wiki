@@ -94,6 +94,7 @@
    - [クロスボウ](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#クロスボウ)
    - [スティッキー地雷<sub>(MC1.15以降)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#スティッキー地雷ハチミツブロック-mc115以降)
    - [テレポーター<sub>(MC1.16以降)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#テレポーターランタン魂のランタン-mc116以降)
+   - [ねじれツタ<sub>(MC1.16以降)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Item#ねじれツタ-mc116以降)
 
 アイテムの詳細説明は[こちら][Item]。
 
