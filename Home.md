@@ -50,7 +50,7 @@
 ### 役職欠け
 ゲーム参加者数より、1人多い状態で役職が用意されます。
 
-ゲーム開始時に、人外(人狼/白狼/羽衣狐/猫又)以外の役職からランダムで1つの役職が欠けます。
+ゲーム開始時に、人外(人狼/賢狼/白狼/羽衣狐/猫又)以外の役職からランダムで1つの役職が欠けます。
 
 ### 配役設定
 配役設定を自動にすると、デフォルトの役職割り振りがされます。
@@ -58,9 +58,9 @@
 配役設定を手動にすると、コマンドを実行したプレイヤーが役職の割り振りを決定できます。
 
 ### ゲームモード(勝利条件)
- - 村人陣営 (村人/予言者/霊媒師/共有者/探偵/猫又/偽予言者)
+ - 村人陣営 (村人/共有者/パン屋/予言者/偽予言者/賢者/霊媒師/探偵/赤ずきん/猫又)
    - 勝利条件 : **人狼陣営の全滅**
- - 人狼陣営 (人狼/白狼/狂人)  
+ - 人狼陣営 (人狼/賢狼/白狼/狂人/狂信者)  
     人狼陣営の勝利条件は、3つのモードから選択可能。
    - 通常人狼モード
      - 勝利条件 : **村人陣営を人狼陣営の人数以下にすること**
@@ -68,7 +68,7 @@
      - 勝利条件 : **村人陣営が2人以下にすること**
    - 殲滅モード
      - 勝利条件 : **村人陣営の全滅**
- - 羽衣狐/背徳者
+ - 羽衣狐陣営 (羽衣狐/背徳者)
    - 勝利条件 : **村人/人狼どちらかの陣営が勝利条件達成時に生存**
  - 怪盗
    - 勝利条件 : **盗んだ役職の勝利条件**に依存
@@ -101,22 +101,25 @@
 役職は、以下の13役職です。
  - 村人陣営
    - [村人](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#村人)
+   - [共有者](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#共有者)
+   - [パン屋](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#パン屋)
    - [予言者](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#予言者)
+   - [偽予言者](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#偽予言者)
+   - [賢者](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#賢者)
    - [霊媒師](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#霊媒師)
-   - [共有者<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#共有者)
-   - [探偵<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#探偵)
-   - [怪盗<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#怪盗)
-   - [猫又<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#猫又)
-   - [偽予言者<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#偽予言者)
-   - [賢者<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#賢者)
+   - [探偵](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#探偵)
+   - [怪盗](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#怪盗)
+   - [赤ずきん](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#赤ずきん)
+   - [猫又](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#猫又)
  - 人狼陣営
    - [人狼](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#人狼)
-   - [白狼<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#白狼)
+   - [賢狼](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#賢狼)
+   - [白狼](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#白狼)
    - [狂人](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#狂人)
-   - [狂信者<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#狂信者)
+   - [狂信者](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#狂信者)
  - 羽衣狐陣営
-   - [羽衣狐<sub>(追加役職としてのみ)</sub>](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#羽衣狐)
-   - [背徳者<sub>(追加役職としてのみ)</sub> ](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#背徳者)
+   - [羽衣狐](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#羽衣狐)
+   - [背徳者]　(https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#背徳者)
 
 役職の詳細説明は[こちら][Role]。
 
