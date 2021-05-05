@@ -120,7 +120,7 @@
    - [狂信者](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#狂信者)
  - 羽衣狐陣営
    - [羽衣狐](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#羽衣狐)
-   - [背徳者]　(https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#背徳者)
+   - [背徳者](https://github.com/KizahashiLuca/minecraft_werewolf_light_japanese/wiki/Role#背徳者)
 
 役職の詳細説明は[こちら][Role]。
 
